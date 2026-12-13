@@ -1,11 +1,12 @@
 # Agent Guidelines & Repository Conventions
 
-## Git Commit Conventions (Google Style)
-* **Imperative Subject Line**: Write the first line as a standalone command/order (e.g. `Route incoming senders...`, not `Routed` or `Routing`), under 50 characters when possible (hard limit 72 characters). Do not use conventional commit tags like `feat:`, `fix:`, etc., and do not end the subject with a period.
-* **Line Wrapping (72 Columns)**: Hard wrap all body lines at 72 characters (never exceed 80 characters). When passing commit messages via shell commands, include explicit newline breaks (`\n`) so lines are never stored as single continuous unwrapped paragraphs.
-* **Explain the "Why"**: Use the body (separated from the subject by a blank line) to explain the motivation, context, and problem solved rather than repeating what is obvious from the code diff.
-* **Brevity & Proportionality**: Keep descriptions concise and proportionate to the change—typically 1 to 2 focused sentences in the body. Avoid laundry lists or novels.
-* **No Task Numbers**: Do not reference roadmap task numbers (e.g. `Task 27`) in commit messages; focus on architectural and functional descriptions.
+## Git Commit Conventions
+Follow the seven rules of [How to Write a Git Commit Message](https://cbea.ms/git-commit/):
+* **Separate Subject from Body**: Always separate the subject line from the body with a single blank line.
+* **50-Character Subject Limit**: Keep the subject line strictly at or under 50 characters. Never use conventional commit tags (`feat:`, `fix:`, etc.) or end the subject with a period.
+* **Capitalize & Imperative Mood**: Capitalize the subject line and write it in the imperative mood so it completes *"If applied, this commit will `<subject>`"* (e.g. `Add section resolution to cache and exports`, not `Added` or `Adding`).
+* **72-Character Body Wrap**: Hard wrap all body lines strictly at 72 characters. When passing commit messages via shell commands, include explicit newline breaks (`\n`) so lines are never stored as single unwrapped paragraphs.
+* **Explain What & Why**: Use the body to explain *what* changed and *why* (motivation, context, and problem solved) rather than repeating *how* from the diff. Keep it concise—typically 1 to 2 focused sentences—and never reference roadmap task numbers (e.g. `Task 27`).
 
 ## Todoist API Reference & Versioning
 * **Primary API Documentation**: Always reference the official **Todoist REST API v1** documentation at `https://developer.todoist.com/api/v1/`.
